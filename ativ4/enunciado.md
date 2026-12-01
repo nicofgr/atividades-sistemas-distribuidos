@@ -12,8 +12,6 @@ Quando decidir o modelo que seguirá, me avise para que a ideia seja avaliada e 
 
 Caso não consiga pensar em um algoritmo, fale comigo. Tenho algumas sugestões e exemplos que podem auxiliá-los a escolher uma direção.
 
-Data de entrega: 23/06/2026, 23:59, via Moodle.
-
 Entregar o código-fonte da solução e uma explicação do problema analisado.
 
 Trabalho individual ou em dupla.
